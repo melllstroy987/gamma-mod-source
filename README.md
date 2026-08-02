@@ -34,16 +34,6 @@ The mod stores its configuration in:
 .minecraft/config/gammamod/config.json
 ```
 
-You can manually edit this file to adjust settings.
-
-## Building
-
-```bash
-./gradlew build
-```
-
-The built JAR will be in `build/libs/`.
-
 ## License
 
 MIT License
