@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fabric
+run/
+remappedSrc/
+
+# Project
+bin/
+*.jar
+*.class

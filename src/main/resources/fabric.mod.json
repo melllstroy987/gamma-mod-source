@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "gammamod",
+  "version": "${version}",
+  "name": "Gamma Mod",
+  "description": "Toggle gamma brightness with G key. State is saved automatically.",
+  "authors": ["WIFT21"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/gammamod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gammamod.GammaMod"
+    ]
+  },
+  "mixins": [
+    "gammamod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
